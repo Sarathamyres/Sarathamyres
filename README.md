@@ -7,5 +7,6 @@ My name is Thamyres, and I am a Mechatronics Engineering student at Universidade
 - 👯 I'm looking for an internship
 - 💬 I enjoy chatting about anything and everything in the world
 - 📫 How to reach me: thamyressara071@gmail.com
+- 🌍 Dream: Traveling the world
 - ⚡ Fun fact: Besides coding, I used to play the cello and I love cooking
 
